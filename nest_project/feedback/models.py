@@ -19,7 +19,7 @@ class feedback(models.Model):
 
     message = models.TextField()
 
-    def _str_(self):
-        return self.name
+   def __str__(self):
+    return self.name
 
 
