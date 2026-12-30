@@ -7,9 +7,9 @@ class feedbackform(forms.ModelForm):
         model = feedback
         fields = ['name', 'department', 'feedback_type', 'message']
 
-    def _init_(self, *args, **kwargs):
-        super()._init_(*args, **kwargs)
-
+   def __init__(self, *args, **kwargs):
+    super().__init__(*args, **kwargs)
+       
         for field in self.fields.values():
             field.widget.attrs.update({
                 'class': 'form-control'
