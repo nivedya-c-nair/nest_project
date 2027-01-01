@@ -1,30 +1,36 @@
-# Student Feedback Portal
+# 🎓 Student Feedback Portal
 
-A web-based application developed using Django that allows students to submit feedback, suggestions, and complaints through a simple and user-friendly interface.
+A web-based application developed using Django that allows students to submit feedback about different college facilities and services.
 
-## Overview
+## 📌 Project Overview
 
-The Student Feedback Portal provides a platform for students to share their feedback by selecting a feedback category and submitting their comments.
+The Student Feedback Portal provides students with a simple platform to share their opinions, suggestions and concerns. Submitted feedback is stored in a database and can be managed through Django's built-in administration panel.
 
-## Features
+## ✨ Features
 
-- Student feedback submission
-- Feedback categorization
-- Form validation
-- Success confirmation after submission
-- Responsive user interface
-- Django backend
-- SQLite database integration
+- Student feedback submission.
+- Four feedback categories:
+  - Academic
+  - Library
+  - Hostel
+  - Cafeteria
+- Form validation using Django ModelForm.
+- Automatic database storage of submitted feedback.
+- Submission success confirmation page.
+- About and Contact pages.
+- Django administration panel for managing feedback records.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- Django
-- HTML
-- CSS
-- SQLite
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Django | Backend framework |
+| SQLite | Database |
+| HTML | Page structure |
+| CSS | Styling |
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 nest_project/
@@ -43,49 +49,66 @@ nest_project/
 │   ├── urls.py
 │   └── wsgi.py
 │
-├── db.sqlite3
 ├── manage.py
 └── README.md
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/nivedya-c-nair/nest_project.git
 ```
 
-2. Navigate to the project directory:
+### 2. Navigate to the Django project folder
 
 ```bash
-cd nest_project
+cd nest_project/nest_project
 ```
 
-3. Install Django:
+### 3. Install dependencies
 
 ```bash
-python -m pip install django
+python -m pip install django python-dotenv
 ```
 
-4. Apply database migrations:
+### 4. Configure environment variables
+
+Generate a new Django secret key:
+
+```bash
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+```
+
+Create a `.env` file in the same folder as `manage.py` and add:
+
+```env
+SECRET_KEY=your_generated_secret_key
+```
+
+Never upload your actual `.env` file to GitHub.
+
+### 5. Apply database migrations
 
 ```bash
 python manage.py migrate
 ```
 
-5. Start the development server:
+### 6. Start the development server
 
 ```bash
 python manage.py runserver
 ```
 
-6. Open your browser and visit:
+### 7. Open the application
 
-```text
+Visit:
+
 http://127.0.0.1:8000/
-```
 
-## Author
+## 👩‍💻 Author
 
-Nivedya
+**Nivedya**
+
+BTech Computer Science and Engineering Student.
