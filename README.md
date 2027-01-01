@@ -4,7 +4,9 @@ A web-based application developed using Django that allows students to submit fe
 
 ## 📌 Project Overview
 
-The Student Feedback Portal provides students with a simple platform to share their opinions, suggestions and concerns. Submitted feedback is stored in a database and can be managed through Django's built-in administration panel.
+The Student Feedback Portal provides students with a platform to share their opinions and suggestions by selecting a feedback category and submitting their comments.
+
+Submitted feedback is stored in an SQLite database and can be managed through Django's administration panel.
 
 ## ✨ Features
 
@@ -15,20 +17,18 @@ The Student Feedback Portal provides students with a simple platform to share th
   - Hostel
   - Cafeteria
 - Form validation using Django ModelForm.
-- Automatic database storage of submitted feedback.
-- Submission success confirmation page.
+- Automatic database storage.
+- Submission success confirmation.
 - About and Contact pages.
 - Django administration panel for managing feedback records.
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Programming language |
-| Django | Backend framework |
-| SQLite | Database |
-| HTML | Page structure |
-| CSS | Styling |
+- Python
+- Django
+- SQLite
+- HTML
+- CSS
 
 ## 📂 Project Structure
 
@@ -50,7 +50,7 @@ nest_project/
 │   └── wsgi.py
 │
 ├── manage.py
-└── README.md
+└── .gitignore
 ```
 
 ## ⚙️ Installation and Setup
@@ -61,7 +61,7 @@ nest_project/
 git clone https://github.com/nivedya-c-nair/nest_project.git
 ```
 
-### 2. Navigate to the Django project folder
+### 2. Navigate to the Django project directory
 
 ```bash
 cd nest_project/nest_project
@@ -75,19 +75,21 @@ python -m pip install django python-dotenv
 
 ### 4. Configure environment variables
 
-Generate a new Django secret key:
+Generate a Django secret key:
 
 ```bash
 python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 ```
 
-Create a `.env` file in the same folder as `manage.py` and add:
+Create a `.env` file in the same directory as `manage.py`.
+
+Add your generated key:
 
 ```env
 SECRET_KEY=your_generated_secret_key
 ```
 
-Never upload your actual `.env` file to GitHub.
+Never upload your `.env` file to GitHub.
 
 ### 5. Apply database migrations
 
@@ -95,7 +97,7 @@ Never upload your actual `.env` file to GitHub.
 python manage.py migrate
 ```
 
-### 6. Start the development server
+### 6. Run the development server
 
 ```bash
 python manage.py runserver
