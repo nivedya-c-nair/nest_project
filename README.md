@@ -114,3 +114,9 @@ http://127.0.0.1:8000/
 **Nivedya**
 
 BTech Computer Science and Engineering Student.
+
+## 📸 Screenshots
+
+### Homepage
+
+![Student Feedback Portal Homepage](screenshots/homepage.png)
